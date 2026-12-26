@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# FrameFlow: vendor ships prebuilt tkdnd libraries for Linux/macOS too
+!vendor/tkinterdnd2/tkdnd/**/*.so
+
+# FrameFlow: PyInstaller runtime needs its compiled .pyd modules (not Python caches)
+!FrameFlow/**/*.pyd
